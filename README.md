@@ -1,8 +1,8 @@
-# EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
+<img width="983" height="597" alt="image" src="https://github.com/user-attachments/assets/507263ac-9c59-46d1-b560-5e2388252c7c" /># EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** |S.Surajkanth | **Reg. No.:** | 26014162|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |2-12-2026 | **Batch / Section:** |Saturday/1:15-2:45 |
 
 ---
 
@@ -47,7 +47,8 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## CIRCUIT DIAGRAM
 
-*[ Insert the LVDT construction / circuit diagram here ]*
+<img width="362" height="382" alt="image" src="https://github.com/user-attachments/assets/efd88f3f-6aec-4cef-b1af-879dff6cd547" />
+
 
 **Figure 1:** LVDT – construction and circuit diagram
 
@@ -57,13 +58,15 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="983" height="597" alt="image" src="https://github.com/user-attachments/assets/46ebb635-0e20-4d77-b577-be58f2011fdb" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="977" height="567" alt="image" src="https://github.com/user-attachments/assets/5fa63f8e-fe20-46a4-8d72-4cb02228f781" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
