@@ -1,4 +1,4 @@
-<img width="983" height="597" alt="image" src="https://github.com/user-attachments/assets/507263ac-9c59-46d1-b560-5e2388252c7c" /># EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
+# EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
 | **Name:** |S.Surajkanth | **Reg. No.:** | 26014162|
 |---|---|---|---|
